@@ -1,5 +1,6 @@
 # Tarefas
-- [ ] Criar página de drywall com preços fictícios, endereço e WhatsApp.
-- [ ] Adicionar imagens ilustrativas e verificar página no computador e celular.
-- [ ] Conectar formulário ao Kommo — aguarda link do webhook.
-- [ ] Configurar rastreamento — aguarda identificadores reais de GTM, Meta Pixel e Google Ads.
+- [x] Criar página de drywall com preços fictícios, endereço e WhatsApp.
+- [x] Verificar página no computador e celular, perguntas frequentes e links do WhatsApp.
+- [x] Usar foto estática e pedidos diretamente pelo WhatsApp, conforme escolha do usuário.
+- [ ] Integração com Kommo — aguarda link do webhook, contato pelo WhatsApp disponível enquanto isso.
+- [ ] Rastreamento de anúncios — aguarda identificadores reais de GTM, Meta Pixel e Google Ads.

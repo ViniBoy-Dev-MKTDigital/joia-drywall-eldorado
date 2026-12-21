@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Use TanStack Start with the landing page in `src/routes/index.tsx`; keep shared design tokens in `src/styles.css` to preserve the supported runtime and a consistent visual system.
+- Store page media as CDN asset pointers in `src/assets`, keeping large binaries out of the repository.
