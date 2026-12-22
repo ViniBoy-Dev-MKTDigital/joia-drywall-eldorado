@@ -4,6 +4,7 @@ import { Faq } from "@/components/sections/Faq";
 import { Gallery } from "@/components/sections/Gallery";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { Hero } from "@/components/sections/Hero";
+import { Products } from "@/components/sections/Products";
 import { Process } from "@/components/sections/Process";
 import { QuoteForm } from "@/components/sections/QuoteForm";
 import { Services } from "@/components/sections/Services";
@@ -16,6 +17,7 @@ export function App() {
     <PageLayout>
       <Hero />
       <Benefits />
+      <Products />
       <Gallery />
       <Services />
       <Process />

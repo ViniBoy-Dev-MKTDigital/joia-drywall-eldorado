@@ -17,6 +17,7 @@ export const EVENTS = {
 export type CtaLocation =
   | "cabecalho"
   | "topo"
+  | "produtos"
   | "servicos"
   | "diferenciais"
   | "final"

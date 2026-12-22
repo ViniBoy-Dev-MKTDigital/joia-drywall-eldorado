@@ -25,19 +25,81 @@ export const hero = {
   primaryCta: "Pedir orçamento no WhatsApp",
   secondaryCta: "Preencher formulário",
   checks: ["Orçamento sem compromisso", "Material e instalação no mesmo lugar"],
-  // Imagem do topo (fundo transparente, fica "em pé" sobre a faixa de benefícios).
-  // Se o arquivo não existir em public/images/, o topo aparece só com o texto.
-  image: "/images/joia-topo.webp",
-  imageAlt: "Joia, mascote do Depósito Joia, fazendo sinal de positivo",
+  // Imagem do topo. Se o arquivo não existir em public/images/, o topo aparece só com o texto.
+  // imageKind "produto": foto centralizada ao lado do texto.
+  // imageKind "figura": personagem de fundo transparente "em pé" sobre a faixa de benefícios.
+  image: "/images/chapa-gesso-topo.webp",
+  imageWidth: 640,
+  imageHeight: 400,
+  imageKind: "produto" as "produto" | "figura",
+  imageAlt: "Chapas de gesso para drywall: standard, resistente à umidade e resistente ao fogo",
 };
+
+export const productsIntro = {
+  title: "Materiais para drywall na loja",
+  subtitle: "Tudo o que a sua obra precisa no Depósito Joia, no Eldorado.",
+  cta: "Consultar no WhatsApp",
+};
+
+// Mosaico de produtos. Fotos em public/images/produtos/<nome>-<largura>.webp.
+// tile: "grande" (quadrado grande), "larga" (faixa deitada 2×1) ou "pequena" (quadrado).
+// O primeiro da lista deve ser o "grande"; depois a "larga" e as duas "pequena".
+export type Product = {
+  name: string;
+  title: string;
+  alt: string;
+  tile: "grande" | "larga" | "pequena";
+  widths: number[];
+  whatsappMessage: string;
+};
+
+export const products: Product[] = [
+  {
+    name: "estruturas-metalicas",
+    title: "Estruturas metálicas",
+    alt: "Perfis metálicos para drywall: guia, montante, cantoneiras, canaletas e tabicas",
+    tile: "grande",
+    widths: [480, 900],
+    whatsappMessage: "Olá! Vim pelo site e quero saber sobre estruturas metálicas para drywall.",
+  },
+  {
+    name: "chapa-gesso",
+    title: "Chapas de gesso",
+    alt: "Chapas de gesso standard, resistente à umidade e resistente ao fogo",
+    tile: "larga",
+    widths: [640],
+    whatsappMessage: "Olá! Vim pelo site e quero saber sobre chapas de gesso para drywall.",
+  },
+  {
+    name: "placa-cimenticia",
+    title: "Placas cimentícias",
+    alt: "Pilha de placas cimentícias",
+    tile: "pequena",
+    widths: [460],
+    whatsappMessage: "Olá! Vim pelo site e quero saber sobre placas cimentícias.",
+  },
+  {
+    name: "fixacao-acessorios",
+    title: "Fixação e acessórios",
+    alt: "Buchas e parafusos de fixação para drywall",
+    tile: "pequena",
+    widths: [460, 860],
+    whatsappMessage: "Olá! Vim pelo site e quero saber sobre fixação e acessórios para drywall.",
+  },
+];
 
 export const galleryIntro = { title: "Nossos serviços" };
 
 // Fotos reais de obras em public/images/servicos/, cada uma em duas larguras:
 // <nome>-400.webp e <nome>-720.webp (proporção 3×4, em pé). Acrescente o nome aqui.
 // Com a lista vazia, a seção não aparece.
-// Exemplo: { name: "parede-01", alt: "Quarto dividido com parede de drywall" }
-export const gallery: { name: string; alt: string }[] = [];
+export const gallery: { name: string; alt: string }[] = [
+  { name: "parede-isolamento", alt: "Parede de drywall sendo montada com lã de isolamento acústico" },
+  { name: "escritorio-estrutura", alt: "Estrutura metálica de drywall dividindo uma sala comercial" },
+  { name: "painel-tv", alt: "Painel de TV em drywall com nichos iluminados" },
+  { name: "parede-porta", alt: "Parede de drywall com vão de porta em um galpão" },
+  { name: "estante-nichos", alt: "Estante de drywall com nichos e iluminação embutida" },
+];
 
 export const benefits: { icon: LucideIcon; label: string }[] = [
   { icon: PanelsTopLeft, label: "Paredes e forros sob medida" },

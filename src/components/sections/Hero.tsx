@@ -9,7 +9,7 @@ export function Hero() {
   const [hasImage, setHasImage] = useState(true);
 
   return (
-    <section className={`hero ${hasImage ? "" : "hero--no-image"}`}>
+    <section className={`hero hero--${hero.imageKind} ${hasImage ? "" : "hero--no-image"}`}>
       <div className="container hero-inner">
         <div className="hero-text">
           <p className="tag">{hero.tag}</p>
@@ -34,8 +34,8 @@ export function Hero() {
             className="hero-figure"
             src={hero.image}
             alt={hero.imageAlt}
-            width={640}
-            height={640}
+            width={hero.imageWidth}
+            height={hero.imageHeight}
             fetchPriority="high"
             onError={() => setHasImage(false)}
           />

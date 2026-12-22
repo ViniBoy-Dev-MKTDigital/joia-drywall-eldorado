@@ -67,6 +67,15 @@
   height: min(520px, 70vh);
 }
 
+/* Topo com foto de produto (em vez de personagem em pé): centralizada, com espaço embaixo */
+.hero--produto .hero-figure {
+  align-self: center;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin-bottom: 64px;
+}
+
 /* Faixa de benefícios */
 .benefits {
   background: var(--color-bg-muted);
@@ -93,11 +102,80 @@
   color: var(--color-accent);
 }
 
-/* Nossos serviços (galeria de fotos) */
-.gallery {
+/* Produtos (mosaico): 1 bloco grande, 1 largo e 2 pequenos */
+.products {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 12px;
+}
+
+.product--grande {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.product--larga {
+  grid-column: span 2;
+  aspect-ratio: 2 / 1;
+}
+
+.product--pequena {
+  aspect-ratio: 1 / 1;
+}
+
+.product-link {
+  position: relative;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+  background: #fff;
+}
+
+.product-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-link:hover img {
+  transform: scale(1.04);
+}
+
+.product-caption {
+  position: absolute;
+  inset: auto 0 0;
+  display: grid;
+  gap: 2px;
+  padding: 32px 16px 14px;
+  background: linear-gradient(transparent, rgb(0 31 70 / 0.85));
+  color: #fff;
+}
+
+.product-caption strong {
+  font-size: 1.1rem;
+}
+
+.product-caption span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+/* Nossos serviços (galeria de fotos): 3 por linha, a última linha fica centralizada */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.gallery li {
+  width: calc((100% - 24px) / 3);
 }
 
 .gallery img {
@@ -362,13 +440,31 @@ blockquote {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .gallery {
+  .hero-figure {
+    height: 380px;
+  }
+
+  .hero--produto .hero-figure {
+    height: auto;
+    margin-bottom: 40px;
+  }
+
+  .products {
     grid-template-columns: repeat(2, 1fr);
     gap: 8px;
   }
 
-  .hero-figure {
-    height: 380px;
+  .product--grande {
+    grid-row: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .gallery {
+    gap: 8px;
+  }
+
+  .gallery li {
+    width: calc((100% - 8px) / 2);
   }
 
   .final-cta-inner {
@@ -402,6 +498,22 @@ blockquote {
 
   .hero-figure {
     height: 300px;
+  }
+
+  .hero--produto .hero-figure {
+    height: auto;
+  }
+
+  .product-caption {
+    padding: 24px 10px 10px;
+  }
+
+  .product-caption strong {
+    font-size: 0.95rem;
+  }
+
+  .product--pequena .product-caption span {
+    display: none; /* no celular, bloco pequeno mostra só o nome */
   }
 
   .hero-actions .btn {
