@@ -18,7 +18,6 @@ export type CtaLocation =
   | "cabecalho"
   | "topo"
   | "produtos"
-  | "instalacao"
   | "servicos"
   | "diferenciais"
   | "final"

@@ -69,12 +69,10 @@ export const products: { name: string; title: string; alt: string; whatsappMessa
   },
 ];
 
-// Chamada logo abaixo dos produtos, para quem também quer a instalação
+// Texto logo abaixo dos produtos, que leva para os tipos de serviço
 export const installCta = {
   title: "Quer a instalação também?",
-  text: "Nossa equipe instala paredes e forros de drywall. Peça o orçamento da mão de obra.",
-  button: "Pedir orçamento de instalação",
-  whatsappMessage: "Olá! Vim pelo site e quero um orçamento de instalação de drywall.",
+  text: "Nossa equipe instala paredes e forros de drywall. Escolha o tipo de serviço e faça um orçamento com nossos vendedores.",
 };
 
 export const galleryIntro = { title: "Nossos serviços" };

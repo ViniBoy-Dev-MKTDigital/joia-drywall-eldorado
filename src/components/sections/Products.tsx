@@ -2,7 +2,7 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { installCta, products, productsIntro } from "@/content/drywall";
 
-/** Produtos da loja lado a lado + chamada para orçamento de instalação. */
+/** Produtos da loja lado a lado + texto que leva para os tipos de serviço. */
 export function Products() {
   return (
     <section className="section" id="produtos">
@@ -32,13 +32,8 @@ export function Products() {
         </ul>
 
         <div className="install-cta">
-          <div>
-            <h3>{installCta.title}</h3>
-            <p className="muted">{installCta.text}</p>
-          </div>
-          <WhatsAppButton location="instalacao" message={installCta.whatsappMessage}>
-            {installCta.button}
-          </WhatsAppButton>
+          <h3>{installCta.title}</h3>
+          <p className="muted">{installCta.text}</p>
         </div>
       </div>
     </section>
