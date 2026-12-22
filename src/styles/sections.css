@@ -102,68 +102,60 @@
   color: var(--color-accent);
 }
 
-/* Produtos (mosaico): 1 bloco grande, 1 largo e 2 pequenos */
+/* Produtos: lado a lado, 4 no computador e 2 no celular */
 .products {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-}
-
-.product--grande {
-  grid-column: span 2;
-  grid-row: span 2;
-}
-
-.product--larga {
-  grid-column: span 2;
-  aspect-ratio: 2 / 1;
-}
-
-.product--pequena {
-  aspect-ratio: 1 / 1;
+  gap: 16px;
 }
 
 .product-link {
-  position: relative;
   display: block;
-  height: 100%;
   overflow: hidden;
-  border-radius: var(--radius);
   border: 1px solid var(--color-border);
+  border-radius: var(--radius);
   background: #fff;
+  transition: border-color 0.2s ease;
+}
+
+.product-link:hover {
+  border-color: var(--color-primary);
 }
 
 .product-link img {
   width: 100%;
-  height: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  transition: transform 0.3s ease;
+  background: var(--color-bg-muted);
 }
 
-.product-link:hover img {
-  transform: scale(1.04);
+.product-link strong {
+  display: block;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  text-align: center;
 }
 
-.product-caption {
-  position: absolute;
-  inset: auto 0 0;
-  display: grid;
-  gap: 2px;
-  padding: 32px 16px 14px;
-  background: linear-gradient(transparent, rgb(0 31 70 / 0.85));
-  color: #fff;
-}
-
-.product-caption strong {
-  font-size: 1.1rem;
-}
-
-.product-caption span {
+/* Chamada de instalação, logo abaixo dos produtos */
+.install-cta {
   display: flex;
   align-items: center;
-  gap: 6px;
-  font-size: 0.85rem;
-  opacity: 0.9;
+  justify-content: space-between;
+  gap: 16px 32px;
+  margin-top: 28px;
+  padding: 24px 28px;
+  border-radius: var(--radius);
+  background: var(--color-bg-muted);
+  border: 1px solid var(--color-border);
+}
+
+.install-cta h3 {
+  font-size: 1.2rem;
+}
+
+.install-cta p {
+  margin-top: 4px;
 }
 
 /* Nossos serviços (galeria de fotos): 3 por linha, a última linha fica centralizada */
@@ -451,12 +443,13 @@ blockquote {
 
   .products {
     grid-template-columns: repeat(2, 1fr);
-    gap: 8px;
+    gap: 10px;
   }
 
-  .product--grande {
-    grid-row: auto;
-    aspect-ratio: 1 / 1;
+  .install-cta {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
   }
 
   .gallery {
@@ -504,16 +497,9 @@ blockquote {
     height: auto;
   }
 
-  .product-caption {
-    padding: 24px 10px 10px;
-  }
-
-  .product-caption strong {
-    font-size: 0.95rem;
-  }
-
-  .product--pequena .product-caption span {
-    display: none; /* no celular, bloco pequeno mostra só o nome */
+  .product-link strong {
+    padding: 8px;
+    font-size: 0.85rem;
   }
 
   .hero-actions .btn {

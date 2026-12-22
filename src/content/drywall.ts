@@ -38,55 +38,44 @@ export const hero = {
 export const productsIntro = {
   title: "Materiais para drywall na loja",
   subtitle: "Tudo o que a sua obra precisa no Depósito Joia, no Eldorado.",
-  cta: "Consultar no WhatsApp",
 };
 
-// Mosaico de produtos. Fotos em public/images/produtos/<nome>-<largura>.webp.
-// tile: "grande" (quadrado grande), "larga" (faixa deitada 2×1) ou "pequena" (quadrado).
-// O primeiro da lista deve ser o "grande"; depois a "larga" e as duas "pequena".
-export type Product = {
-  name: string;
-  title: string;
-  alt: string;
-  tile: "grande" | "larga" | "pequena";
-  widths: number[];
-  whatsappMessage: string;
-};
-
-export const products: Product[] = [
-  {
-    name: "estruturas-metalicas",
-    title: "Estruturas metálicas",
-    alt: "Perfis metálicos para drywall: guia, montante, cantoneiras, canaletas e tabicas",
-    tile: "grande",
-    widths: [480, 900],
-    whatsappMessage: "Olá! Vim pelo site e quero saber sobre estruturas metálicas para drywall.",
-  },
+// Produtos lado a lado. Foto quadrada em public/images/produtos/<nome>.webp (400×400).
+// Clicar no produto abre o WhatsApp com a mensagem dele.
+export const products: { name: string; title: string; alt: string; whatsappMessage: string }[] = [
   {
     name: "chapa-gesso",
     title: "Chapas de gesso",
     alt: "Chapas de gesso standard, resistente à umidade e resistente ao fogo",
-    tile: "larga",
-    widths: [640],
     whatsappMessage: "Olá! Vim pelo site e quero saber sobre chapas de gesso para drywall.",
   },
   {
     name: "placa-cimenticia",
     title: "Placas cimentícias",
     alt: "Pilha de placas cimentícias",
-    tile: "pequena",
-    widths: [460],
     whatsappMessage: "Olá! Vim pelo site e quero saber sobre placas cimentícias.",
   },
   {
     name: "fixacao-acessorios",
     title: "Fixação e acessórios",
     alt: "Buchas e parafusos de fixação para drywall",
-    tile: "pequena",
-    widths: [460, 860],
     whatsappMessage: "Olá! Vim pelo site e quero saber sobre fixação e acessórios para drywall.",
   },
+  {
+    name: "estruturas-metalicas",
+    title: "Estruturas metálicas",
+    alt: "Perfis metálicos para drywall: guia, montante, cantoneiras, canaletas e tabicas",
+    whatsappMessage: "Olá! Vim pelo site e quero saber sobre estruturas metálicas para drywall.",
+  },
 ];
+
+// Chamada logo abaixo dos produtos, para quem também quer a instalação
+export const installCta = {
+  title: "Quer a instalação também?",
+  text: "Nossa equipe instala paredes e forros de drywall. Peça o orçamento da mão de obra.",
+  button: "Pedir orçamento de instalação",
+  whatsappMessage: "Olá! Vim pelo site e quero um orçamento de instalação de drywall.",
+};
 
 export const galleryIntro = { title: "Nossos serviços" };
 

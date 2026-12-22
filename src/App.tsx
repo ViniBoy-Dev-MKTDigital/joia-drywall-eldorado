@@ -18,8 +18,8 @@ export function App() {
       <Hero />
       <Benefits />
       <Products />
-      <Gallery />
       <Services />
+      <Gallery />
       <Process />
       <WhyUs />
       <Testimonials />

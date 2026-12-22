@@ -18,7 +18,7 @@ Leva o visitante ao WhatsApp, direto ou por um formulário.
 | Ordem das seções (tirar ou trocar de lugar) | `src/App.tsx`                            |
 | Visual de uma seção                         | `src/components/sections/<Seção>.tsx`    |
 | Cores, fonte, cantos arredondados           | `src/styles/tokens.css`                  |
-| Fotos dos produtos (mosaico)                | `public/images/produtos/` + lista `products` em `src/content/drywall.ts` |
+| Fotos dos produtos                          | `public/images/produtos/` + lista `products` em `src/content/drywall.ts` |
 | Fotos e logo do cabeçalho                   | `public/images/` (`marca.png`)           |
 | Fotos da galeria "Nossos serviços"          | `public/images/servicos/` + lista em `src/content/drywall.ts` |
 | Ícone da aba do navegador                   | `public/favicon.png`                     |
@@ -55,8 +55,8 @@ src/
   `<nome>-400.webp` (celular) e `<nome>-720.webp` (computador), em pé, proporção 3×4. Enquanto a lista estiver vazia, a seção não aparece.
   Para incluir uma foto, gere os dois arquivos e acrescente o nome na lista `gallery` em
   `src/content/drywall.ts`.
-- **Produtos (mosaico):** `public/images/produtos/<nome>-<largura>.webp`. Um bloco "grande" (quadrado),
-  um "larga" (2×1) e dois "pequena" (quadrados); larguras listadas em `products`.
+- **Produtos:** quadradas, 400×400, em `public/images/produtos/<nome>.webp`, lado a lado
+  (4 no computador, 2 no celular). Lista `products` em `src/content/drywall.ts`.
 - **Topo:** foto da chapa de gesso (`chapa-gesso-topo.webp`, 640×400), `imageKind: "produto"`.
 - **Chamada final:** mascote Joia com fundo transparente (`joia-final.webp`, 640×640). Elas ficam "em pé" na borda de baixo da seção.
 - Prefira imagens leves: o visitante do anúncio quase sempre está no celular.
