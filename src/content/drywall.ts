@@ -69,12 +69,6 @@ export const products: { name: string; title: string; alt: string; whatsappMessa
   },
 ];
 
-// Texto logo abaixo dos produtos, que leva para os tipos de serviço
-export const installCta = {
-  title: "Quer a instalação também?",
-  text: "Nossa equipe instala paredes e forros de drywall. Escolha o tipo de serviço e faça um orçamento com nossos vendedores.",
-};
-
 export const galleryIntro = { title: "Nossos serviços" };
 
 // Fotos reais de obras em public/images/servicos/, cada uma em duas larguras:
@@ -104,8 +98,8 @@ export type Service = {
 };
 
 export const servicesIntro = {
-  title: "Escolha o tipo de serviço",
-  subtitle: "O valor da mão de obra é calculado por m² e passado no orçamento.",
+  title: "Quer a instalação também?",
+  subtitle: "Nossa equipe instala paredes e forros de drywall. Escolha o tipo de serviço e faça um orçamento com nossos vendedores.",
   note: "Placas, perfis, massa e parafusos você encontra na nossa loja. A gente orienta a quantidade.",
 };
 

@@ -137,24 +137,6 @@
   text-align: center;
 }
 
-/* Chamada de instalação, logo abaixo dos produtos */
-.install-cta {
-  margin-top: 28px;
-  text-align: center;
-  padding: 24px 28px;
-  border-radius: var(--radius);
-  background: var(--color-bg-muted);
-  border: 1px solid var(--color-border);
-}
-
-.install-cta h3 {
-  font-size: 1.2rem;
-}
-
-.install-cta p {
-  margin-top: 4px;
-}
-
 /* Nossos serviços (galeria de fotos): 3 por linha, a última linha fica centralizada */
 .gallery {
   display: flex;
