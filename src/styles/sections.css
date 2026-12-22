@@ -137,9 +137,9 @@
   text-align: center;
 }
 
-/* Chamada de instalação, logo abaixo dos produtos */
+/* Faixa de instalação, no começo da seção de serviços */
 .install-cta {
-  margin-top: 28px;
+  margin-bottom: 48px;
   text-align: center;
   padding: 24px 28px;
   border-radius: var(--radius);

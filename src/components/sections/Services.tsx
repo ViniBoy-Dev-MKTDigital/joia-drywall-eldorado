@@ -2,12 +2,16 @@ import { Check, Store } from "lucide-react";
 
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
-import { services, servicesIntro } from "@/content/drywall";
+import { installCta, services, servicesIntro } from "@/content/drywall";
 
 export function Services() {
   return (
     <section className="section" id="servicos">
       <div className="container">
+        <div className="install-cta">
+          <h3>{installCta.title}</h3>
+          <p className="muted">{installCta.text}</p>
+        </div>
         <SectionTitle title={servicesIntro.title} subtitle={servicesIntro.subtitle} />
         <div className="grid-2">
           {services.map((service) => (

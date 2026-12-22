@@ -69,7 +69,7 @@ export const products: { name: string; title: string; alt: string; whatsappMessa
   },
 ];
 
-// Texto logo abaixo dos produtos, que leva para os tipos de serviço
+// Faixa no começo da seção de serviços, em cima de "Escolha o tipo de serviço"
 export const installCta = {
   title: "Quer a instalação também?",
   text: "Nossa equipe instala paredes e forros de drywall. Escolha o tipo de serviço e faça um orçamento com nossos vendedores.",
